@@ -55,6 +55,21 @@ export async function proxy(request) {
     }
   }
 
+  // 4. Content negotiation: agents asking for Markdown get a Markdown
+  // rendering of the same page (internal fetches from that route are skipped).
+  const accept = request.headers.get("accept") || "";
+  if (
+    /text\/markdown/i.test(accept) &&
+    !request.headers.get("x-agent-markdown-internal") &&
+    !/\.[a-zA-Z0-9]+$/.test(path) &&
+    !path.startsWith("/.well-known")
+  ) {
+    const mdUrl = request.nextUrl.clone();
+    mdUrl.pathname = "/api/agent-markdown";
+    mdUrl.search = `?path=${encodeURIComponent(path + request.nextUrl.search)}`;
+    return NextResponse.rewrite(mdUrl);
+  }
+
   return nextWithPathname(request);
 }
 
@@ -70,6 +85,6 @@ export const config = {
      * - sitemap.xml
      * - robots.txt
      */
-    "/((?!api|_next/static|_next/image|favicon.ico|sitemap.xml|robots.txt).*)",
+    "/((?!api|_next/static|_next/image|favicon.ico|sitemap.xml|robots.txt|llms.txt).*)",
   ],
 };
