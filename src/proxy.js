@@ -67,7 +67,10 @@ export async function proxy(request) {
     const mdUrl = request.nextUrl.clone();
     mdUrl.pathname = "/api/agent-markdown";
     mdUrl.search = `?path=${encodeURIComponent(path + request.nextUrl.search)}`;
-    return NextResponse.rewrite(mdUrl);
+    // The query string can be dropped on rewrite, so also pass the path in a header.
+    const mdHeaders = new Headers(request.headers);
+    mdHeaders.set("x-agent-markdown-path", path + request.nextUrl.search);
+    return NextResponse.rewrite(mdUrl, { request: { headers: mdHeaders } });
   }
 
   return nextWithPathname(request);
