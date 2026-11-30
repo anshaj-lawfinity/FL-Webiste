@@ -1,3 +1,4 @@
+// Agent-facing site description (llms.txt, Markdown, MCP).
 // Shared, agent-facing description of factorylicence.in.
 // Used by /llms.txt, the Markdown content-negotiation route, the MCP server
 // and its server card, so they all describe the site the same way.
