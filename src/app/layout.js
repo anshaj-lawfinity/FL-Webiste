@@ -7,6 +7,8 @@ import Script from "next/script";
 import FloatingGetStartedButton from "@/components/FloatingGetStartedButton";
 import { Poppins } from "next/font/google";
 import TrackingScript from "@/components/TrackingScript";
+import WebMcpTools from "@/components/WebMcpTools";
+import { SERVICE_PAGES } from "@/lib/agentSite";
 
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://factorylicence.in").replace(/\/+$/, "");
 
@@ -40,10 +42,26 @@ export default function RootLayout({ children }) {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "ProfessionalService",
+        "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
         "@id": "https://factorylicence.in/#organization",
         name: "Factory Licence",
+        legalName: "FactoryLicence.in",
+        alternateName: "FactoryLicence.in",
+        description:
+          "Compliance consultancy helping businesses in India obtain factory licences, Fire NOCs, pollution NOCs (CTE/CTO) and building plan approvals.",
         url: "https://factorylicence.in/",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://factorylicence.in/fav2.png",
+        },
+        image: "https://factorylicence.in/assets/factory-og-image.jpg",
+        email: "info@factorylicence.in",
+        priceRange: "₹₹",
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: 28.585293,
+          longitude: 77.068899,
+        },
         telephone: "+91 99107 74687",
         address: {
           "@type": "PostalAddress",
@@ -81,7 +99,28 @@ export default function RootLayout({ children }) {
           telephone: "+91 99107 74687",
           areaServed: ["IN"],
           availableLanguage: ["en", "hi"],
+          email: "info@factorylicence.in",
         },
+        hasOfferCatalog: { "@id": "https://factorylicence.in/#services" },
+      },
+      {
+        "@type": "OfferCatalog",
+        "@id": "https://factorylicence.in/#services",
+        name: "Licensing and compliance services",
+        itemListElement: SERVICE_PAGES.map((s, i) => ({
+          "@type": "Offer",
+          position: i + 1,
+          itemOffered: {
+            "@type": "Service",
+            "@id": `https://factorylicence.in${s.path}#service`,
+            name: s.title,
+            description: s.desc,
+            url: `https://factorylicence.in${s.path}`,
+            serviceType: s.title.replace(/ in .*/, ""),
+            provider: { "@id": "https://factorylicence.in/#organization" },
+            areaServed: { "@type": "State", name: s.title.replace(/^.* in /, "") },
+          },
+        })),
       },
       {
         "@type": "WebSite",
@@ -89,6 +128,7 @@ export default function RootLayout({ children }) {
         url: "https://factorylicence.in/",
         name: "Factory Licence",
         publisher: { "@id": "https://factorylicence.in/#organization" },
+        inLanguage: "en-IN",
       },
     ],
   };
@@ -155,30 +195,8 @@ export default function RootLayout({ children }) {
         </Script>
       </head>
       <body className={`${poppins.variable} font-sans`} suppressHydrationWarning>
-        {/* Strip extension-injected attributes before React hydrates to avoid hydration mismatch (e.g. fdprocessedid, data-lt-installed) */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-(function(){
-  var attrs = ['fdprocessedid','data-lt-installed','form_signature','alternative_form_signature','field_signature','visibility_annotation'];
-  function strip(){
-    try {
-      attrs.forEach(function(attr){
-        document.querySelectorAll('['+attr+']').forEach(function(el){ el.removeAttribute(attr); });
-      });
-    } catch(e){}
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', strip);
-  else strip();
-  try {
-    var obs = new MutationObserver(strip);
-    obs.observe(document.documentElement, { attributes: true, subtree: true, attributeFilter: attrs });
-  } catch(e){}
-})();
-            `.trim(),
-          }}
-        />
         <TrackingScript />
+        <WebMcpTools />
 
         <FloatingGetStartedButton />
         {/* Google Tag Manager (noscript) */}

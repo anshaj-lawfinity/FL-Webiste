@@ -96,11 +96,41 @@ import FaqSection from "@/components/FaqSection";
 import UniversalFeeCalculator from "@/components/UniversalFeeCalculator";
 import ExtendedContent from "@/components/ExtendedContent";
 import RecentBlogsSection from "@/components/RecentBlogsSection";
+import { faqs } from "@/data/homeFaqs";
 import { CmsStaticSyncBoundary } from "@/components/cms/FactoryCmsJsonLd";
+
+const homeSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://factorylicence.in/#webpage",
+      url: "https://factorylicence.in/",
+      name: metadata.title,
+      description: metadata.description,
+      isPartOf: { "@id": "https://factorylicence.in/#website" },
+      about: { "@id": "https://factorylicence.in/#organization" },
+      inLanguage: "en-IN",
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://factorylicence.in/#faq",
+      mainEntity: faqs.map((f) => ({
+        "@type": "Question",
+        name: f.question,
+        acceptedAnswer: { "@type": "Answer", text: f.answer },
+      })),
+    },
+  ],
+};
 
 const Page = () => {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeSchema) }}
+      />
       {/* Preload LCP hero image — browser fetches it before JS hydrates HeroSection */}
       <link
         rel="preload"
