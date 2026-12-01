@@ -6,6 +6,8 @@ import { FaPlus, FaMinus } from "react-icons/fa";
 // import EditorJsRenderer from "./EditorJsRenderer";
 import BlogSidebarContactForm from "./BlogSidebarContactForm";
 import BlogCard from "./BlogCard";
+import ReviewedBy from "@/components/reviewer/ReviewedBy";
+import ReviewerProfileCard from "@/components/reviewer/ReviewerProfileCard";
 import { AiOutlineLike, AiTwotoneLike } from "react-icons/ai";
 import { FaRegCopy, FaFacebook, FaTwitter, FaLinkedin } from "react-icons/fa";
 import { FaRegShareFromSquare } from "react-icons/fa6";
@@ -736,6 +738,12 @@ export default function BlogsClientUI({ blog, recentBlogs = [] }) {
             {blogTitle}
           </h1>
 
+          <ReviewedBy
+            reviewer={blog.reviewer}
+            lastUpdated={blog.lastUpdated || blog.updatedAt}
+            className="mb-4"
+          />
+
           {/* Cover image */}
           {/* Cover image */}
           {blog.image && (
@@ -763,6 +771,8 @@ export default function BlogsClientUI({ blog, recentBlogs = [] }) {
             />
           ) : null}
           <BlogCta />
+          {/* Reviewer profile at the end of the blog */}
+          <ReviewerProfileCard reviewer={blog.reviewer} className="mt-10" />
         </div>
 
         <aside className="w-full lg:w-1/4 hidden lg:block right-0 lg:mt-6 lg:sticky lg:top-32">

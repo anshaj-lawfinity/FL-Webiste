@@ -3,6 +3,7 @@ import CmsDynamicLandingPage from "@/components/pages/CmsDynamicLandingPage";
 import { CmsLandingBoundary } from "@/components/cms/FactoryCmsJsonLd";
 import { buildCmsMetadata, getFactoryCmsLandingPageLive, isPublishedCmsLandingPage } from "@/lib/cms";
 import RecentBlogsSection from "@/components/RecentBlogsSection";
+import ReviewerFooter from "@/components/reviewer/ReviewerFooter";
 
 // Always resolve CMS slug from CRM on request — avoids stale 404 after SEO publishes.
 export const dynamic = "force-dynamic";
@@ -46,6 +47,7 @@ export default async function CmsLandingSlugPage({ params }) {
   return (
     <>
       <CmsDynamicLandingPage page={page} />
+      <ReviewerFooter page={page} slug={slug} />
       <RecentBlogsSection />
       <CmsLandingBoundary slug={slug} page={page} />
     </>

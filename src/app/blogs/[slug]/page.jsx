@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import Script from 'next/script';
 import BlogsClientUI from '@/components/BlogsClientUI';
+import ReviewedPageJsonLd from '@/components/reviewer/ReviewedPageJsonLd';
 import { getBlogBySlug, getBlogRobots, getBlogSchema, getRecentBlogsForBlog } from '@/lib/blogs';
 
 export const dynamic = 'force-dynamic';
@@ -132,6 +133,12 @@ export default async function BlogDetails({ params }) {
           gtag('config', 'AW-17199345901');
         `}
       </Script>
+      <ReviewedPageJsonLd
+        url={`https://factorylicence.in/blogs/${resolvedParams.slug}`}
+        name={blog.metaTitle || blog.title}
+        reviewer={blog.reviewer}
+        lastReviewed={blog.lastUpdated || blog.updatedAt}
+      />
       <BlogsClientUI
         key={blog._id || blog.id || resolvedParams.slug}
         blog={blog}

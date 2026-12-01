@@ -25,6 +25,7 @@ import ContactFormModal from "@/components/ContactFormModal";
 import ContactForm from "@/components/ContactForm";
 import ContactFormBlogs from "@/components/ContactFormBlogs";
 import HeroVideoSection from "@/components/HeroVideoSection";
+import ReviewedStrip from "@/components/reviewer/ReviewedStrip";
 import FaqSectionDelhi from "@/components/FaqSectionDelhi";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import StateFaqCTA from "@/components/StateFaqCTA";
@@ -102,6 +103,7 @@ export default function FactoryLicenceDelhiPage({ page }) {
         </div>
       </section>
       <HeroVideoSection />
+      <ReviewedStrip page={page} />
       {/* Main Content */}
       <section className="max-w-7xl mx-auto md:py-16 md:px-0 px-4 grid md:grid-cols-4 gap-10 text-gray-800 relative">
         {/* Left Side Content */}
