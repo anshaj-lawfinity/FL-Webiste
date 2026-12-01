@@ -6,6 +6,7 @@ import ContactFormModal from "@/components/ContactFormModal";
 import ContactForm from "@/components/ContactForm";
 import ContactFormBlogs from "@/components/ContactFormBlogs";
 import HeroVideoSection from "@/components/HeroVideoSection";
+import ReviewedStrip from "@/components/reviewer/ReviewedStrip";
 import BreadcrumbNav from "@/components/BreadcrumbNav";
 import StateFaqCTA from "@/components/StateFaqCTA";
 import { CMS_RICH_TEXT_CLASS } from "@/components/cms/FactoryCmsDomSync";
@@ -86,6 +87,7 @@ export default function CmsDynamicLandingPage({ page }) {
       </section>
 
       <HeroVideoSection />
+      <ReviewedStrip page={page} />
 
       <section className="max-w-7xl mx-auto py-6 px-4 grid md:grid-cols-4 gap-10 text-gray-800">
         <div className="md:col-span-3 space-y-14">
