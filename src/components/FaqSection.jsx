@@ -1,42 +1,9 @@
 "use client"
-import {   useState } from 'react';
+import { useState } from 'react';
 
 import { ChevronDown, ChevronUp } from "lucide-react";
 
-const faqs = [
-  {
-    question: "Is a factory licence required for small-scale manufacturing units?",
-    answer: "Yes, if the unit employs 10 or more workers with power or 20 or more without power.",
-  },
-  {
-    question: "Can I operate my factory while the application is pending?",
-    answer: "No, you must receive the licence before commencing manufacturing operations.",
-  },
-  {
-    question: "What is pthe validity of a factory licence?",
-    answer: "Typically valid for 1 year; some states offer up to 5 years with renewal options.",
-  },
-  {
-    question: "Is the process online or offline?",
-    answer: "Most states, including Delhi, Haryana and UP, offer online applications and processing.",
-  },
-  {
-    question: "Who issues the Factory Licence in Delhi?",
-    answer: "The Labour Department, Government of NCT of Delhi.",
-  },
-  {
-    question: "Is physical inspection mandatory?",
-    answer: "Yes, the concerned authority inspects the premises before issuing the licence.",
-  },
-  {
-    question: "Can  factorylicence.in | help with inspections and renewals?",
-    answer: "Yes, we offer end-to-end support including pre-inspection readiness and timely renewal services.",
-  },
-  {
-    question: "Are fire and pollution NOCs mandatory?",
-    answer: "Yes, especially for medium to large factories or those involved in chemical or hazardous production.",
-  },
-];
+import { faqs } from "@/data/homeFaqs";
 
 export default function FaqSection() {
   const [openIndex, setOpenIndex] = useState(null);
@@ -45,16 +12,16 @@ export default function FaqSection() {
     setOpenIndex(openIndex === i ? null : i);
   };
 
-  // Split the FAQs into two halves
   const mid = Math.ceil(faqs.length / 2);
   const firstHalf = faqs.slice(0, mid);
   const secondHalf = faqs.slice(mid);
 
   return (
-    <section className="bg-gradient-to-b from-[#f9f9ff] to-white py-16 px-6">
+    <section id="faqs" className="bg-gradient-to-b from-[#f9f9ff] to-white py-16 px-6">
       <div className="max-w-5xl mx-auto">
+        {/* Homepage FAQ heading */}
         <h2 className="text-3xl sm:text-4xl font-semibold text-center text-[#000000] mb-12">
-          Frequently Asked Questions
+          Frequently Asked Questions For Factory Licence
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -81,7 +48,7 @@ export default function FaqSection() {
 
                     <div
                       className={`overflow-hidden px-6 transition-all duration-300 text-gray-600 text-base ${
-                        openIndex === actualIndex ? 'max-h-96 pb-2' : 'max-h-0'
+                        openIndex === actualIndex ? 'max-h-96 pb-4' : 'max-h-0'
                       }`}
                     >
                       <p>{faq.answer}</p>
