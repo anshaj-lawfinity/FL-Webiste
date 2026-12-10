@@ -24,7 +24,7 @@ export default function HeroSection() {
         <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           <article className="text-white w-full order-1">
             <h1 className="md:text-5xl text-4xl capitalize font-semibold md:mb-6 mb-2">
-              Factory Licence Registration & Renewal Online in India – Apply Now
+              Know how to apply for Factory Licence Registration & Renewal Online in India
             </h1>
             <p className="text-sm mb-6 sm:mb-8">
               Establishing a new manufacturing operation or upgrading from an already existing

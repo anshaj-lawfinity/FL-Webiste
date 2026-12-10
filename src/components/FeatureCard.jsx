@@ -23,12 +23,12 @@ const PARAGRAPHS = [
     a comprehensive review of the layout of the factory, it&apos;s safety measures,
     waste management system and compliance with various rules and regulations. It
     also depends on the nature of the facility, you may also need to complete the
-    online fire permit apply process as part of their overall
+    online fire safety certificate apply process as part of their overall
     regulatory compliance requirements. The licence may need to be renewed every
     year or within a stipulated time as per the requirements of the state. Ignoring
     these requirements shall lead to legal complications including penalties,
     fines etc. and in some case, say non-compliance to safety laws by not
-    registering for fire noc online registration can even lead to the force
+    registering for fire NOC online registration can even lead to forced
     shutdowns.
   </>,
   <>
