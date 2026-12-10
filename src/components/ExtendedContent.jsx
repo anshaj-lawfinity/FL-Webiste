@@ -117,18 +117,18 @@ const ExtendedContent = () => {
                             <h3 className="text-2xl font-semibold text-gray-800">Advantages Of A Factory Licence Registration</h3>
                         </div>
                         <p className="text-sm text-gray-600 mb-6 leading-relaxed">
-                            Obtaining a factory license registration with approved fire and pollution permits can be beneficial for the following reasons:
+                            Obtaining a factory license registration for services like fire clearance certificate online, and industry pollution certificate apply online can be beneficial for the following reasons:
                         </p>
                         <div className="space-y-6">
                             {[
                                 {
                                     title: "Legal Recognition & Protection",
-                                    desc: "A legal licence for a factory is a symbol that your factory has been recognised by the law, and this will give your factory protection from legal complications and shutdowns due to non-compliance. Other approvals like a pollution certification can improve the compliance record and operational integrity of the factory.",
+                                    desc: "A legal licence for a factory is the symbol that your factory has been recognised by the law, and this symbol will give your factory protection from legal complications and shutdowns due to non-compliance.Other approvals like a fire safety clearance certificate and factory pollution certificate apply online can improve the compliance record and operational integrity of the factory.",
                                     icon: Landmark
                                 },
                                 {
                                     title: "Ensure Safety & Welfare at Workplace",
-                                    desc: "The licence minimises accidents by mandating to follow-up of all the safety standards and employee welfare regulations, which improves the satisfaction of employees. Moreover, regular compliance activities, that includes the renewal of fire approval online, the government is pressuring Factories to obtain a legal licence because having a registration for your factory ensures that the factory is running smoothly, which can help your factories maintain safety standards and operational continuity. On the other hand, factories should also conduct routine fire safety checks and recheck their fire extinguisher equipment as per the prescribed maintenance schedule to ensure better safety.",
+                                    desc: "The licence minimises accidents by mandating to follow-up of all the safety standards and employee welfare regulations, which improves the satisfaction of employees. Moreover, regular compliance activities, that includes the renewal of fire safety certificate online, the government is pressuring Factories to obtain a legal licence because having a registration for your factory ensures that the factory is running smoothly, which can help your factories maintain safety standards and operational continuity. On the other hand, factories should also conduct routine fire safety checks and renew fire extinguisher equipment as per the prescribed maintenance schedule to ensure better safety.",
                                     icon: HardHat
                                 },
                                 {
@@ -138,7 +138,7 @@ const ExtendedContent = () => {
                                 },
                                 {
                                     title: "Access to Government Schemes",
-                                    desc: "Government schemes, subsidies, and certification will only be used by the factories that are recognised by the government authorities. However, many united from the numerous industries also need to have a fire safety permit and other types of statutory approvals to meet the sector-specific compliance requirements.",
+                                    desc: "Government schemes, subsidies, and certification will only be used by the factories that are recognised by the government authorities. However, many united from the numerous industries also need to have a fire safety license and other types of statutory approvals to meet the sector-specific compliance requirements. ",
                                     icon: CheckCircle2
                                 },
                                 {
@@ -185,7 +185,7 @@ const ExtendedContent = () => {
                             "Public or private sector enterprises that fall under the definition of a \"factory\" in the Factories Act, 1948.",
                             "Industrial warehouses use machinery for processing, altering, repackaging, or handling goods.",
                             "Export-Oriented Units (EOUs) are involved in any manufacturing activity.",
-                            "Entities that require pollution control or fire NOC clearance due to operational risks are also subject to stricter regulatory oversight. Such establishments are often required to obtain a fire permit before commencing operations or applying for certain regulatory approvals."
+                            "Entities that require pollution control or fire safety certificate clearance due to operational risks are also subject to stricter regulatory oversight. Such establishments are often required to obtain a fire safety NOC before commencing operations or applying for certain regulatory approvals."
                         ].map((point, idx) => (
                             <div key={idx} className="flex gap-4 items-start py-2 border-b border-gray-50 last:border-0 hover:bg-gray-50/50 transition-colors px-2 rounded-lg">
                                 <div className="mt-1 bg-green-100 text-green-600 rounded-full p-0.5">
@@ -198,7 +198,7 @@ const ExtendedContent = () => {
 
                     <div className="mt-12 p-6 bg-purple-50 rounded-2xl border border-purple-100 text-center">
                         <p className="text-gray-700 font-medium">
-                            We can assist you with online registration of your factory in India. And also provide help in getting <InternalLink className="text-blue-500 underline" href="/pollution-noc-in-delhi">pollution clearances in Delhi</InternalLink>, <InternalLink className="text-blue-500 underline" href="/pollution-noc-in-haryana">Pollution NOC in Haryana</InternalLink>, and <InternalLink className="text-blue-500 underline" href="/pollution-noc-in-uttar-pradesh">Pollution NOC in Uttar Pradesh</InternalLink>.
+                            We can assist you with online registration of your factory in India. And also provide help in getting <InternalLink className="text-blue-500 underline" href="/pollution-noc-in-delhi">pollution noc certificate in Delhi</InternalLink>, <InternalLink className="text-blue-500 underline" href="/pollution-noc-in-haryana">Pollution NOC in Haryana</InternalLink>, and <InternalLink className="text-blue-500 underline" href="/pollution-noc-in-uttar-pradesh">Pollution NOC in Uttar Pradesh</InternalLink>. Wealso assisst in hospital pollution certificate online for your medical establishment.
                         </p>
                     </div>
                 </div>
@@ -248,7 +248,7 @@ const ExtendedContent = () => {
                     </div>
 
                     <p className="text-sm text-gray-600 leading-relaxed font-medium mt-6 mb-6">
-                        Note: Depending on the size and nature of operations, a fire approval may also be required before the application can be processed by the concerned authorities.
+                        Note: Depending on the size and nature of operations, a fire NOC certificate may also be required before the application can be processed by the concerned authorities.
                     </p>
 
                     <div className="mt-6 p-8 bg-gray-900 rounded-2xl text-white text-center">
@@ -456,7 +456,7 @@ const ExtendedContent = () => {
                                 </div>
                                 <div className="bg-gray-50 p-4 rounded-xl border border-gray-100 hover:shadow-sm transition-shadow">
                                     <p className="font-semibold text-gray-800 mb-2">After April (up to year-end):</p>
-                                    <p className="text-sm text-gray-600 font-sans italic">• Same as above plus for any related registration: Late fee = INR 150 (for first 3 months) + 5% of license fee per additional month</p>
+                                    <p className="text-sm text-gray-600 font-sans italic">• Same as above plus for fire licence renewal or any related registration: Late fee = INR 150 (for first 3 months) + 5% of license fee per additional month</p>
                                 </div>
                                 <div className="bg-gray-50 p-4 rounded-xl border border-gray-100 hover:shadow-sm transition-shadow">
                                     <p className="font-semibold text-gray-800 mb-2">Beyond one year:</p>
