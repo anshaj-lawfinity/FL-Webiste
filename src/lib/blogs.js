@@ -1,7 +1,8 @@
 import { cache } from "react";
 import { normalizeBlogPresentationVersion } from "@/lib/blogPresentation.mjs";
 
-const API_BASE = "https://internal.lawfinity.in";
+const API_BASE = process.env.NEXT_PUBLIC_CRM_CMS_BASE_URL || process.env.CRM_CMS_BASE_URL ||
+  (process.env.NODE_ENV === "development" ? "http://localhost:3000" : "https://internal.lawfinity.in");
 
 function tryParseJsonLd(value = "") {
   const trimmed = String(value).trim();

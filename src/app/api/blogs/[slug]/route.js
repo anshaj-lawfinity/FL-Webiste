@@ -1,4 +1,4 @@
-const API_BASE = "https://internal.lawfinity.in";import { getBlogBySlug } from "@/lib/blogs";
+import { getBlogBySlug } from "@/lib/blogs";
 
 export async function GET(request, { params }) {
   const resolvedParams = await params;

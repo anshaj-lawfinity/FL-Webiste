@@ -1,3 +1,4 @@
+import { toClientCmsPage } from "@/lib/cmsClientPage";
 import { notFound } from "next/navigation";
 import CmsDynamicLandingPage from "@/components/pages/CmsDynamicLandingPage";
 import { CmsLandingBoundary } from "@/components/cms/FactoryCmsJsonLd";
@@ -38,7 +39,7 @@ export async function generateMetadata({ params }) {
 
 export default async function CmsLandingSlugPage({ params }) {
   const { slug } = await params;
-  const page = await getFactoryCmsLandingPageLive(slug);
+  const page = toClientCmsPage(await getFactoryCmsLandingPageLive(slug));
 
   if (!isPublishedCmsLandingPage(page)) {
     notFound();
