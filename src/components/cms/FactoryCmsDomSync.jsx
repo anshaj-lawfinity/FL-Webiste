@@ -1989,6 +1989,11 @@ function syncConnectedServices(page) {
   if (!nav) return;
 
   const card = nav.parentElement;
+  // The new service-specific interlink card replaces this legacy CMS list.
+  if (nav.closest("aside")?.querySelector('[data-interlinks="true"]')) {
+    if (card) card.style.display = "none";
+    return;
+  }
   if (!Array.isArray(services) || !services.length) {
     if (card) card.style.display = "none";
     return;

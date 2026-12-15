@@ -1,4 +1,6 @@
 import { toClientCmsPage } from "@/lib/cmsClientPage";
+import FactoryInterlinks from "@/components/cms/FactoryInterlinks";
+import { getFactoryInterlinks } from "@/lib/factoryInterlinks";
 // app/factory-licence-in-delhi/page.jsx
 
 import PollutionNOCHaryanaPage from "@/components/pages/PollutionNOCHaryanaPage";
@@ -80,13 +82,18 @@ export async function generateMetadata() {
 export default async function Page() {
   // Server-rendered so the CMS body ships in the initial HTML — avoids the
   // hardcoded-then-CMS-content flash that the old client-only DOM sync caused.
-  const page = toClientCmsPage(await getFactoryCmsLandingPage(LANDING_SLUG));
+  const [rawPage, interlinks] = await Promise.all([
+    getFactoryCmsLandingPage(LANDING_SLUG),
+    getFactoryInterlinks(`/${LANDING_SLUG}`),
+  ]);
+  const page = toClientCmsPage(rawPage);
 
   return (
     <>
       <link rel="preload" as="image" href="/assets/factory-pollution-certificate-in-haryana.webp" fetchPriority="high" media="(min-width: 768px)" />
       <link rel="preload" as="image" href="/assets/factory-pollution-certificate-in-haryana-mobile.jpg" fetchPriority="high" media="(max-width: 767px)" />
-      <PollutionNOCHaryanaPage page={page} />
+      <PollutionNOCHaryanaPage page={page} interlinks={interlinks} />
+      <FactoryInterlinks groups={interlinks} variant="section" className="md:hidden" />
       <ReviewerFooter page={page} slug={LANDING_SLUG} />
       <RecentBlogsSection />
       <CmsLandingBoundary slug={LANDING_SLUG} page={page} />
