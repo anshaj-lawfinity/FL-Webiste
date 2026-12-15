@@ -6,9 +6,9 @@ export const faqs = [
       "Factory licence fee can normally be remunerated at the relative State Labour Department or Factories and Boilers Department portal. On submitting the application, the applicants may opt for online payment mode, which will be possible through net banking, UPI, debit card, and credit card.",
   },
   {
-    question: "How to renew fire prevention certificate online?",
+    question: "How to renew fire license online?",
     answer:
-      "For fire prevention certificate renewal online, you need to go to the concerned states authority portal, log in to the portal and upload updated documents, then pay the renewals fee and submit the renewals application ahead of the expiry date of the licence.",
+      "For fire license renewal online, you need to go to the concerned states authority portal, log in to the portal and upload updated documents, then pay the renewals fee and submit the renewals application ahead of the expiry date of the licence.",
   },
   {
     question: "How can I apply for a factory licence?",
@@ -18,7 +18,7 @@ export const faqs = [
   {
     question: "What is factory license in india?",
     answer:
-      "Factory license is a licence granted under the Factories Act based on the statutory requirement with the condition that a factory unit should run and operate its operations under the condition as laid out in the Factories Act as labour welfare, health, safety, and environmental regulations.",
+      "actory license is a licence granted in the name of a factory unit, say pollution board certificate for clinic, which has been granted under the Factories Act based on the statutory requirement with the condition that a factory unit should run and operate its operations under the condition as laid out in the Factories Act as labour welfare, health, safety, and environmental regulations.",
   },
   {
     question: "How to register factory license?",
@@ -53,7 +53,7 @@ export const faqs = [
   {
     question: "What are the documents required to obtain the Fire NOC?",
     answer:
-      "In order to get Fire NOC, one requires building layout plans, proof of property ownership, building stability certificate, and evidence of installation of fire safety equipment. The requirements may differ according to local municipalities and building type.",
+      "In order to get Fire Safety Certificate (or Fire NOC), one requires building layout plans, proof of property ownership, building stability certificate, and evidence of installation of fire safety equipment. The requirements may differ according to local municipalities and building type.",
   },
   {
     question: "How do I get my NOC of pollution for my business?",

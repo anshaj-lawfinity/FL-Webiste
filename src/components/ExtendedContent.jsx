@@ -39,7 +39,7 @@ const ExtendedContent = () => {
                     <p className="max-w-3xl mx-auto text-base text-gray-600 leading-relaxed">
                         Planning to establish a new factory in India? However, are you aware of the legal formalities you must fulfil for your factory licence registration? If not, then don&apos;t worry, we are here to help you with the complete factory enrollment process. You will get all the information about the Factory licence registration, Factory licence fees, and Factory licence renewal fees.
                         <br /><br />
-                        We guide all the businesses to get a factory registration license by handling the documentation, filing, inspecting the documents and coordinating with the different departments. When it&apos;s about registering a new manufacturing unit, our team also helps you with fire NOC online apply process, that makes sure that the documents which are provided are accurate,and are timely submitted. Please give us a call. If you have any queries about the Factory licence registration process, feel free to call us. We are always ready to help.
+                        We guide all businesses to get a factory registration license by handling the documentation, filing, inspecting the documents and coordinating with the different departments. When it's about registering a new manufacturing unit, our team also helps you with fire NOC online apply process, that makes sure that the documents which are provided are accurate,and are timely submitted.  Please give us a call. If you have any queries about the Factory licence registration process, feel free to call us. We are always ready to help.
                     </p>
                 </div>
 
@@ -269,7 +269,7 @@ const ExtendedContent = () => {
                             How to Apply Factory Licence Online?
                         </h3>
                         <p className="text-sm text-purple-100 leading-relaxed mb-2">
-                            The application for a factory licence, obtaining a factory licence and registration of a factory licence will generally involve the planning stage, submission of statutory forms, submission of supporting documents, fee payment and the departmental inspection phase prior to the issuance of the licence.
+                        The application for a factory licence, obtaining a factory licence and registration of a factory licence will generally involve the planning stage, submission of statutory forms, submission of supporting documents, fee payment and the departmental inspection phase prior to the issuance of the licence. Carefully follow the instructions for factory license apply online:
                         </p>
                         <p className="text-xs font-normal text-purple-100 italic mb-6">Carefully follow the instructions for factory license apply online:</p>
 
@@ -328,7 +328,7 @@ const ExtendedContent = () => {
 
                         <div className="mt-10 pt-8 border-t border-purple-400/30">
                             <p className="text-center text-sm md:text-base font-medium">
-                                Are you also looking for the state-wise services, such as <InternalLink className="text-blue-500 underline" href="/fire-noc-in-delhi">Fire NOC Delhi</InternalLink>, <InternalLink className="text-blue-500 underline" href="/fire-noc-in-haryana">Fire NOC in Haryana</InternalLink>, <InternalLink className="text-blue-500 underline" href="/fire-noc-in-uttar-pradesh">Fire NOC Uttar Pradesh</InternalLink>? If yes, then register your query now and make your application process easy!
+                                Are you also looking for the fire noc license, such as <InternalLink className="text-blue-500 underline" href="/fire-noc-in-delhi">Fire NOC Delhi</InternalLink>, <InternalLink className="text-blue-500 underline" href="/fire-noc-in-haryana">Fire NOC in Haryana</InternalLink>, <InternalLink className="text-blue-500 underline" href="/fire-noc-in-uttar-pradesh">Fire NOC Uttar Pradesh</InternalLink>? If yes, then register your query now and make your application process easy!
                             </p>
                         </div>
                     </div>
@@ -401,7 +401,7 @@ const ExtendedContent = () => {
                                 ))}
                             </ul>
                             <p className="text-sm text-red-800 mt-4 font-sans italic leading-relaxed">
-                                Note: You need to make sure that you need timely renewal of fire no objection certificate online, when and wherever required. This would help you to meet with the compliance issues and delays that might come up related to regulatory approvals.
+                                Note: You need to make sure that you need timely renewal of fire safety certificate online, when and wherever required. This would help you to meet with the compliance issues and delays that might come up related to regulatory approvals.
                             </p>
                         </div>
 
@@ -552,7 +552,7 @@ const ExtendedContent = () => {
                         </div>
 
                         <p className="text-gray-700 font-medium border-l-4 border-[#7c4bdf] pl-4">
-                            It is a legal prerequisite before any production can commence. In most of the cases, a fire no-objection certificate is also a requirement for the approval process before the certificate for factory license is issued, which makes it up for a full compliance.
+                        It is a legal prerequisite before any production can commence. In most of the cases, a fire NOC certificate is also a requirement for the approval process before the certificate for factory license is issued, which makes it up for a full compliance.
                         </p>
                     </div>
                 </div>
@@ -571,7 +571,7 @@ const ExtendedContent = () => {
                             The factory licence and pollution registration process may seem easy, but a single mistake can cause a delay in the process, which will be a waste of time. To save any possible rejection, you will need a professional factory license consultant who will guide you throughout the process. If you are searching for factory licence consultants near me, our team provides complete end-to-end assistance for approvals, documentation, and compliance.
                         </p>
                         <p className="text-gray-300 leading-relaxed">
-                            Other than the factory NOCs, we also render our services to businesses and other organizations in providing them with specific NOCs related to fire safety, which include residential buildings, hospitals, commercial buildings, clinics, and many more.
+                        Other than the factory NOCs, we also render our services to businesses and other organizations in providing them with specific NOCs related to fire safety, which include fire noc for residential buildings, fire NOC for hospitals, fire noc for commercial buildings, and fire NOC for clinics.
                         </p>
                         <p className="text-gray-300 leading-relaxed">
                             We have a team of expert legal advisors who will provide you with comprehensive support for factory act licence renewal, ensuring your factory remains fully compliant with state regulations without interruptions.
