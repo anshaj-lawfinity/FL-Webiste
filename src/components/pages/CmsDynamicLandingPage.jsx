@@ -12,6 +12,7 @@ import StateFaqCTA from "@/components/StateFaqCTA";
 import { CMS_RICH_TEXT_CLASS } from "@/components/cms/FactoryCmsDomSync";
 import { normalizeCmsBodyHtml } from "@/lib/cms";
 import { getCmsServiceLeadFormCopy, getCmsServiceFaqHeading, getCmsServiceHeroSlides } from "@/lib/leadFormCopy";
+import FactoryInterlinks from "@/components/cms/FactoryInterlinks";
 
 // Empty section shells for FactoryCmsDomSync — IDs must match SECTION_IDS in FactoryCmsDomSync.jsx.
 const STANDARD_SECTIONS = [
@@ -35,7 +36,7 @@ function SectionShell({ id, title }) {
 }
 
 // Generic landing shell for CMS-only service pages (no dedicated static route).
-export default function CmsDynamicLandingPage({ page }) {
+export default function CmsDynamicLandingPage({ page, interlinks = [] }) {
   const [showPopup, setShowPopup] = useState(false);
   const content = page?.content || {};
   const hero = content.hero || {};
@@ -118,10 +119,11 @@ export default function CmsDynamicLandingPage({ page }) {
               description={formCopy.description}
               serviceName={pageTitle}
             />
-            <div className="bg-white rounded-xl shadow-md p-6 border border-violet-100">
+            <div className="bg-white rounded-xl shadow-md p-6 border border-violet-100" hidden={interlinks.length > 0}>
               <h3 className="text-lg font-semibold text-[#7A3EF2] mb-2">Quick Links</h3>
               <nav className="space-y-3 text-sm text-gray-700" />
             </div>
+            <FactoryInterlinks groups={interlinks} />
           </div>
         </aside>
       </section>

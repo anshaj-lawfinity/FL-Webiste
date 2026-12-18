@@ -70,7 +70,9 @@ export async function POST(req) {
         webhookPayload.service = serviceName;
       }
 
-      await fetch("https://internal.lawfinity.in/api/sales/organic-factory-webhook", {
+      const crmBase = process.env.NEXT_PUBLIC_CRM_CMS_BASE_URL || process.env.CRM_CMS_BASE_URL ||
+        (process.env.NODE_ENV === "development" ? "http://localhost:3000" : "https://internal.lawfinity.in");
+      await fetch(`${crmBase.replace(/\/$/, "")}/api/sales/organic-factory-webhook`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
