@@ -29,8 +29,9 @@ import StateFaqCTA from "@/components/StateFaqCTA";
 import Link from "next/link";
 import { CMS_RICH_TEXT_CLASS } from "@/components/cms/FactoryCmsDomSync";
 import { normalizeCmsBodyHtml, getCmsBreadcrumbs } from "@/lib/cms";
+import FactoryInterlinks from "@/components/cms/FactoryInterlinks";
 
-export default function FireNocLicenceHaryanaPage({ page }) {
+export default function FireNocLicenceHaryanaPage({ page, interlinks = [] }) {
   const [showPopup, setShowPopup] = useState(false);
   // CMS breadcrumbs take priority — same source FactoryCmsDomSync uses client-side,
   // rendered here up front so it doesn't flash from the hardcoded trail on load.
@@ -447,7 +448,7 @@ export default function FireNocLicenceHaryanaPage({ page }) {
         <aside className="hidden md:block">
           <div className="sticky top-24 space-y-4">
             <ContactFormBlogs />
-            <div className="bg-white rounded-xl shadow-md p-6 space-y-4 border border-violet-100">
+            <div className="bg-white rounded-xl shadow-md p-6 space-y-4 border border-violet-100" hidden={interlinks.length > 0}>
               <h3 className="text-lg font-semibold text-[#7A3EF2] mb-2">
                 Quick Links
               </h3>
@@ -541,6 +542,7 @@ export default function FireNocLicenceHaryanaPage({ page }) {
                 ))}
               </nav>
             </div>
+            <FactoryInterlinks groups={interlinks} />
           </div>
         </aside>
       </section>

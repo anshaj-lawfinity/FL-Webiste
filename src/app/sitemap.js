@@ -1,7 +1,8 @@
 import nextConfig from "../../next.config.mjs";
 import { getCmsMarqueeServices } from "@/lib/cms";
 
-const API_BASE = "https://internal.lawfinity.in";
+const API_BASE = process.env.NEXT_PUBLIC_CRM_CMS_BASE_URL || process.env.CRM_CMS_BASE_URL ||
+  (process.env.NODE_ENV === "development" ? "http://localhost:3000" : "https://internal.lawfinity.in");
 const BASE_URL = "https://factorylicence.in";
 
 export const dynamic = "force-dynamic";
