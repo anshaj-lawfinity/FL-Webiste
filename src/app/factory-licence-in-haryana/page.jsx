@@ -1,8 +1,18 @@
+import { toClientCmsPage } from "@/lib/cmsClientPage";
+import FactoryInterlinks from "@/components/cms/FactoryInterlinks";
+import { getFactoryInterlinks } from "@/lib/factoryInterlinks";
 import FactoryLicenceHaryanaPage from "@/components/pages/FactoryLicenceHaryanaPage";
-import FactoryCmsDomSync from "@/components/cms/FactoryCmsDomSync";
-import { getFactoryCmsLandingPage } from "@/lib/cms";
+import { CmsLandingBoundary } from "@/components/cms/FactoryCmsJsonLd";
+import RecentBlogsSection from "@/components/RecentBlogsSection";
+import ReviewerFooter from "@/components/reviewer/ReviewerFooter";
+import { buildLandingPageMetadata, getFactoryCmsLandingPage } from "@/lib/cms";
 
-export const metadata = {
+const LANDING_SLUG = "factory-licence-in-haryana";
+
+// ISR: cache rendered page for 5 minutes instead of blocking on CMS every request.
+export const revalidate = 300;
+
+const fallbackMetadata = {
   title: "Factory License in Haryana – Online Apply, Fees & Registration",
   description:
     "Get factory license Haryana with online registration support. Apply factory license in Haryana, check factory licence fees in Haryana & expert factory licence Haryana help..",
@@ -38,12 +48,28 @@ export const metadata = {
   },
 };
 
+export async function generateMetadata() {
+  return buildLandingPageMetadata(LANDING_SLUG, fallbackMetadata);
+}
+
 export default async function Page() {
-  const cmsPage = await getFactoryCmsLandingPage("factory-licence-in-haryana");
+  // Server-rendered so the CMS body ships in the initial HTML — avoids the
+  // hardcoded-then-CMS-content flash that the old client-only DOM sync caused.
+  const [rawPage, interlinks] = await Promise.all([
+    getFactoryCmsLandingPage(LANDING_SLUG),
+    getFactoryInterlinks(`/${LANDING_SLUG}`),
+  ]);
+  const page = toClientCmsPage(rawPage);
+
   return (
     <>
-      <FactoryLicenceHaryanaPage />
-      <FactoryCmsDomSync page={cmsPage} />
+      <link rel="preload" as="image" href="/assets/factory-act-haryana.webp" fetchPriority="high" media="(min-width: 768px)" />
+      <link rel="preload" as="image" href="/assets/factory-act-haryana-mobile.jpg" fetchPriority="high" media="(max-width: 767px)" />
+      <FactoryLicenceHaryanaPage page={page} interlinks={interlinks} />
+      <FactoryInterlinks groups={interlinks} variant="section" className="md:hidden" />
+      <ReviewerFooter page={page} slug={LANDING_SLUG} />
+      <RecentBlogsSection />
+      <CmsLandingBoundary slug={LANDING_SLUG} page={page} />
     </>
   );
 }

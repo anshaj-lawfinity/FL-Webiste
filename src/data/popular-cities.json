@@ -1,0 +1,25 @@
+{
+    "_note":  "Edit this file to change the interlinking. \u0027popular\u0027 = the cities shown as Popular Cities on every page, in this order (names are the last part of the page slug). \u0027nearby\u0027 = a big city and the cities near it: the big city shows these cities (not states), and each of them shows the big city back.",
+    "popular":  [
+                    "delhi",
+                    "mumbai",
+                    "bangalore",
+                    "hyderabad",
+                    "chennai",
+                    "kolkata",
+                    "pune",
+                    "ahmedabad",
+                    "chandigarh"
+                ],
+    "nearby":  {
+                   "delhi":  [
+                                 "gurgaon",
+                                 "noida",
+                                 "greater-noida",
+                                 "ghaziabad",
+                                 "faridabad",
+                                 "sonipat",
+                                 "panipat"
+                             ]
+               }
+}
